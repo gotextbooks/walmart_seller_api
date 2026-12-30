@@ -23,7 +23,7 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
 
   spec.add_dependency "httparty", "~> 0.21"
-  spec.add_dependency "json", "~> 2.6"
+  spec.add_dependency "json", ">= 2.6"
   spec.add_dependency "activesupport", ">= 6.0"
   spec.add_dependency "dry-configurable", "~> 1.0"
 
